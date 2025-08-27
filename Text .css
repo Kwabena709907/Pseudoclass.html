@@ -1,0 +1,47 @@
+.p {
+    color: greenyellow;
+}
+
+body {
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    background-color: black;
+
+    color: aquamarine;
+
+}
+
+
+ul>li {
+    color: yellow;
+}
+
+h1+h2 {
+    color: orange;
+}
+
+li:hover {
+    background-color: white;
+}
+
+li:nth-child(2) {
+    color: blue;
+}
+
+p:not(:first-of-type) {
+    color: green;
+}
+
+li::before {
+    content: "🎉"
+}
+
+a::after {
+    content: "🚄"
+}
+
+p::first-letter {
+    font-size: 200%;
+    color: blue;
+}
